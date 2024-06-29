@@ -29,12 +29,13 @@ When installing rucola, a configuration file should be created in the location s
  - `editor` configures the command to edit your notes.
    This is a list of strings.
    The first entry will be treated as an application name, all further entries represent arguments to that command. The special argument `%p` will be replaced by the path of the note to be opened.
-   For example, if you want to run `my_editor --theme <cool-theme> --path <note_path>` to open notes, put `["my_editor", "--theme", "<cool-theme>", "--path", "%p"]`.
    If this value is not set, rucola tries to use your `$EDITOR` environment variable or system default application.
  - `viewer` configures the command for your HTML viewing application.
    The first entry will be treated as an application name, all further entries represent arguments to that command. The special argument `%p` will be replaced by the path of the note whose HTML is to be opened.
-   I use `["firefox", "-P", "<my note profile>", "%p"]` to open the file in a firefox instance with a specific, minimal profile.
    If this is not set, rucola tries to use your systems default application for HTML files.
+
+> [!TIP]
+> For some inspiration and useful tricks such as opening notes in an existing editor instance, take a look at the examples provided in [[External Applications]].
 
 ### HTML conversion
  - `enable_html` is set to `true` by default.
@@ -50,3 +51,6 @@ When installing rucola, a configuration file should be created in the location s
    It builds a simple LaTeX replace macro system:
    While in a math environment, the first element of each entry will be replaced by the second one. Example: Typing `$\field{R}$` will be transformed into `$\mathbb{R}$` before being compiled with KaTeX.
  - `html_prepend` can contain any text you want to prepend to all your HTML files in addition to the KaTeX, css and title.
+
+> [!IMPORTANT]
+> If you do not wish for rucola to continuously create HTML files of your notes, remember to set `enable_html` to `false`.
