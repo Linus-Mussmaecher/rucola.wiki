@@ -34,3 +34,8 @@ Coming soon.
 
 ## Windows
 A `.msi`-Installation file is coming soon.
+
+## Mac
+A dedicated Mac version is currently not planned.
+Installation via cargo is suggested.
+If you want to help bundling a Mac version, open an issue or contact me directly.
