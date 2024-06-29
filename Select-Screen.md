@@ -84,6 +84,8 @@ For every note in the list, the following statistics are shown:
 These statistics let you judge how well-connected a note is, and whether it is mostly relevant within the filtered context or in general.
 You can sort by all of these values, and by the amount of broken links, which is useful for finding and purging these links.
 
+You can freely scroll through the list and open any selected note in the [[Display Screen]] or your configured editor or viewer (see below).
+
 ## File Management
 
 From the select view, you can access a couple of file management options for your notes:
