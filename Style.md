@@ -7,7 +7,7 @@ Internally, rucola uses 6 different ratatui-styles for 6 different categories of
 The categories are
  - **title_style**: For block and screen titles.
  - **subtitle_style**: For table headers and other subtitles _within_ a block.
- - **hotkey_style**: Used for the single characer within another text that indicates the hotkey to trigger the action indicated by the text.
+ - **hotkey_style**: Used for the single character within another text that indicates the hotkey to trigger the action indicated by the text.
  - **text_style**: For all basic text: Table content, descriptions, actions.
  - **selected_style**: For the selected row within a table.
  - **input_style**: For the input text within a text box.
