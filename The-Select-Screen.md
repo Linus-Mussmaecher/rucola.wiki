@@ -6,24 +6,24 @@ Here you will find an (unordered) list overview of all notes currently indexed b
 
 ### Environments
 At the top, there are two blocks of statistics, referring to two environments:
- - The *global environment* consists of all notes currently indexed by rucola and can only be changed by restarting the program (or directly changing your files and reloading the screen).
- - The *local environment* consists of all notes currently matching your search query.
+ - The **global environment** consists of all notes currently indexed by rucola and can only be changed by restarting the program (or directly changing your files).
+ - The **local environment** consists of all notes currently matching your search query.
 
 Per default, statistics are shown for the local environment if you have an active filter and for the global environment otherwise. You can configure this in the config file, see [[Configuration]].
 
 ### Global Statistics
- - The total number of notes.
- - The total number of words & characters in those notes.
+ - The number of notes.
+ - The total number of words in those notes.
+ - The total number of characters in those notes.
  - The total number of (unique) tags used in those notes.
- - The number of broken links, i.e. links for which no target note could be found in the indexed structure.
  - The total number of links between notes.
  - The number of those links which are _broken_, i.e. no valid target file could be found.
 
 ### Local statistics
- - The total number of notes matching your filter.
- - The total number of words & characters in those notes.
+ - The number of notes matching your filter.
+ - The total number of words in those notes.
+ - The total number of characters in those notes.
  - The total number of (unique) tags used in those notes.
- - The number of broken links, i.e. links for which no target note could be found in the indexed structure.
  - The number of links is split into four groups:
     - *Internal links* have both source and target in the local environment.
     - *Incoming links* have their (valid) target in the local environment and a source in the global environment (may also be in the local environment).
@@ -36,29 +36,29 @@ All values are accompanied by a percentage value comparing it to the equivalent 
 The filtering works by a default fuzzy matcher, matching your input to the note _title_.
 In addition, you can include _condition words_ to search for notes fulfilling certain conditions.
 A condition always starts with an identifier and goes to the next whitespace.
- - `#[tag]` declares a tag condition:
+ - `#[tag]` declares a **tag condition**:
    Only notes with the given tag `[tag]` will be shown.
    Here you can use nested tags:
    A note tagged as `#math/topology` can be found by both the conditions `#math` and `#math/topology`, but not by `#topology` itself.
- - `!#[tag]` declares a tag exclusion condition:
+ - `!#[tag]` declares a **tag exclusion condition**:
    Only notes without the given tag `[tag]` will be shown.
    Nested tags apply as above.
- - `>[note]` declares a link condition:
+ - `>[note]` declares a **link condition**:
    Only notes that contain a link to the note `[note]` will be shown.
    For notes whose name contains a whitespace, replace it with `-`.
- - `!>[note]` declares a link exclusion condition:
+ - `!>[note]` declares a **link exclusion condition**:
    Only notes that do not link to the note `[note]` will be shown.
- - `<[note]` declares a backlink condition:
+ - `<[note]` declares a **backlink condition**:
    Only notes that are linked to from the note `[note]` will be shown.
    For notes whose name contains a whitespace, replace it with `-`.
- - `!<[note]` declares a backlink exclusion condition:
+ - `!<[note]` declares a **backlink exclusion condition**:
    Only notes that are not linked to from the note `[note]` will be shown.
 
-Only words not starting with any of these identifiers will be used in the title match.
+Only words not starting with any of these identifiers will be used in the **title match**.
 The order of these conditions words and title matching words can be freely chosen.
 All of these conditions and the title match are case insensitive.
 
-Additionally, you can search the full text of your notes.
+Additionally, you can search the **full text** of your notes.
 When including the character `|` in your search string, everything previous to the `|` will be matched as described above, while everything after will be searched for in the full text content of your files verbatim (without fuzzy matching).
 Full text searching is case insensitive.
 
@@ -82,6 +82,7 @@ For every note in the list, the following statistics are shown:
  - The number of *local inlinks*, i.e. links from other notes within the local environment whose target is that one.
    
 These statistics let you judge how well-connected a note is, and whether it is mostly relevant within the filtered context or in general.
+You can sort by all of these values, and by the amount of broken links, which is useful for finding and purging these links.
 
 ## File Management
 
@@ -101,7 +102,7 @@ From the select view, you can access a couple of file management options for you
  - **Edit** the note in your text editor (see [[Configuration]]).
  - **View** the currently selected notes HTML representation in an external viewer (see [[Configuration]]).
 
-#### Hot reload
+### Hot reload
 Rucola permanently tracks all file changes made within the vault folder, either through the program itself or externally and tries to keep the index up to date.
 This includes edits to notes (updates links, word count, ...), moves & renames, creations and deletions.
 This feature is currently untested on Windows.
