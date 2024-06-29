@@ -19,5 +19,7 @@ It will then show a [[Select Screen]] with a list of all the found notes, along 
 This list can be filtered to find specific notes or to view statistics about subsets of your notes.
 You can then rename, move or delete them or view more specific information about each note in a [[Display Screen]] that lets your trace paths through your note graph and explore new connections.
 Additionally, rucola serves as a hub application to access an external editor or [[convert your notes to HTML|HTML Conversion]] on the fly and view the output in another programm.
+> [!IMPORTANT]
+> If you do not wish for rucola to continuously create HTML files of your notes, remember to disable this behavior in your config file.
 
 Your can customize the look of rucola with a [[style file|Style]], either set in your config file or by passing the `-s <style_file_name>` argument.
