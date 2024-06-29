@@ -16,7 +16,7 @@ When installing rucola, a configuration file should be created in the location s
  - `default_extension` is the default extension to append to newly created notes, `.md` by default.
 
 ### Looks
- - `theme` specifies the name of .toml file that contains information about the look and colors of rucola. This file has to be contained in the config folder desribed in the initial paragraph. This option can be overridden by passing the `-s` flag along with another file name to the application.
+ - `theme` specifies the name of .toml file that contains information about the look and colors of rucola. This file has to be contained in the config folder desribed in the initial paragraph. This option can be overridden by passing the `-s` flag along with another file name to the application. See [[Style]] for more information.
  - `stats_show` specifies which statistics to show on the [[Select Screen]].
    It can have one of three values:
    - `Both`:  Always show both local and global stats.
