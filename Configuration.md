@@ -47,9 +47,7 @@ When installing rucola, a configuration file should be created in the location s
    If not set, no css file will be added to your HTML files.
  - `katex` is set to `true` by default, but can be set to `false` to never prepend a KaTeX preamble to HTML files. 
    If set to true, KaTeX-headers are appended to all files in which math (delimited by single or double $-signs) was detected, causing this math to be rendered as LaTeX.
- - `math_replacments` is a vector of pairs of strings.
-   It builds a simple LaTeX replace macro system:
-   While in a math environment, the first element of each entry will be replaced by the second one. Example: Typing `$\field{R}$` will be transformed into `$\mathbb{R}$` before being compiled with KaTeX.
+ - `math_replacments` is a map from strings to strings, respectively the name and value of a [KaTeX macro](https://katex.org/docs/options.html), only in TOML instead of JSON format. This allows you to use small LaTeX convenience macros, such as replacing `$\field{R}$` with `$\mathbb{R}$` or similar. See [[HTML conversion]] for more details .
  - `html_prepend` can contain any text you want to prepend to all your HTML files in addition to the KaTeX, css and title.
 
 > [!IMPORTANT]
