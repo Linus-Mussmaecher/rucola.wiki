@@ -15,7 +15,20 @@ Two default .css files are provided with rucola, for dark and light mode respect
 ## LaTeX support
 If rucola detects math in your note (delimited by either `$...$` or `$$...$$`), it will append a [KaTeX](https://katex.org/) preamble to the HTML file, causing this code to be rendered as LaTeX.
 This feature can be turned off in the [[Configuration]].
-Additionally, you can configure a set of small-scale string replacements in math mode, such as replacing `\field` with `\mathbb`. In the future, this will be realized via KaTeX macros, but currently, only dumb replacements (so no macros with arguments) are possible.
+
+Additionally, you can define a set of KaTeX macros that closely imitate LaTeX macros.
+See [here](https://katex.org/docs/options.html) for a description of syntax and functionalities.
+The only difference between rucola and raw KaTeX is that you will need to give the map of macros in TOML format, i.e. 
+```json
+{"\\field": "\\mathbb", "\\liealg": "\\mathfrak"}
+```
+becomes
+```toml
+[math_replacements]
+'\field' = '\mathbb'
+'\liealg' = '\mathfrak'
+```
+Note in particular that backslashes do not need to be escaped in TOML as they do in JSON.
 
 ## Syntax Highlighting
 If rucola detects code blocks in your note (delimited by one or more backticks `` `...` ``), it will append a [highlightjs](https://highlightjs.org/) preamble, causing code to be rendered with syntax highlighting in the HTML.
