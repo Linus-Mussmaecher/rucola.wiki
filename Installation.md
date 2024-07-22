@@ -1,41 +1,29 @@
-A list of all the ways to install rucola.
+The many different ways to install `rucola`.
+The program is provided for Linux, Windows and MacOS.
+Installation from the AUR is only possible on Linux, but all other methods are platform independent.
 
-## Platform independent
+### Installation Scripts & Tarballs
+For installation instructions via shell script, `.msi` or tarball, see the [latest release](https://github.com/Linus-Mussmaecher/rucola/releases).
+These installers are generated using [`cargo dist`](https://github.com/axodotdev/cargo-dist) and are provided for Windows, Mac and Linux.
 
-### Cargo (Manual)
-You can clone this repository with
+### AUR
+Install `rucola` from the Arch User Repository:
+```
+ pacman -S rucola-notes
+```
+Install with an AUR helper such as `yay`:
+```
+ yay rucola
+```
+### Crates.io
+Install using `cargo` from [`crates.io`](https://crates.io/crates/rucola-notes):
+```
+ cargo install rucola-notes
+```
+
+### Manual Build
+If you want to build the latest commit of rucola by yourself, you can clone the repository, build & install: 
 ```
  git clone https://github.com/Linus-Mussmaecher/rucola
-```
-and install it via
-```
- cargo install --locked --path .
-```
-it is suggested to then copy the default config to the right directory with
-```
-cp -r default-config/ ~/.config/rucola/
-```
-
-### Cargo (Crates.io)
-Coming soon.
-
-## Linux
-### AUR
-Coming soon.
-
-### Nixpkgs
-Coming soon.
-
-### Debian / Ubuntu
-Coming soon.
-
-### Tarball
-Coming soon.
-
-## Windows
-A `.msi`-Installation file is coming soon.
-
-## Mac
-A dedicated Mac version is currently not planned.
-Installation via cargo is suggested.
-If you want to help bundling a Mac version, open an issue or contact me directly.
+ cd rucola
+ cargo install --path .
