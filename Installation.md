@@ -5,7 +5,7 @@ Installation from the AUR is only possible on Linux, but all other methods are p
 Note that in any case, some sort of [Nerd font](https://www.nerdfonts.com) will be required to properly display some of the icons.
 
 ### Installation Scripts & Tarballs
-For installation instructions via shell script, `.msi` or tarball, see the [latest release](https://github.com/Linus-Mussmaecher/rucola/releases).
+For installation instructions via shell script, `.msi`, homebrew or tarball, see the [latest release](https://github.com/Linus-Mussmaecher/rucola/releases).
 These installers are generated using [`cargo dist`](https://github.com/axodotdev/cargo-dist) and are provided for Windows, Mac and Linux.
 
 ### AUR
