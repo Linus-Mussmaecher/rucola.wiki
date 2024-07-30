@@ -8,16 +8,15 @@ Note that in any case, some sort of [Nerd font](https://www.nerdfonts.com) will 
 For installation instructions via shell script, `.msi`, homebrew or tarball, see the [latest release](https://github.com/Linus-Mussmaecher/rucola/releases).
 These installers are generated using [`cargo dist`](https://github.com/axodotdev/cargo-dist) and are provided for Windows, Mac and Linux.
 
-### AUR
-Install `rucola` from the Arch User Repository either by building from source:
+
+#### Arch Linux
+
+You can install `rucola` from the [official repositories](https://archlinux.org/packages/extra/x86_64/rucola/) using [pacman](https://wiki.archlinux.org/title/pacman):
+
 ```
- pacman -S rucola-notes
+pacman -S rucola
 ```
-or by installing a prepackaged binary:
-```
- pacman -S rucola-notes-bin
-```
-Or install with an AUR helper such as `yay` as pick your install method:
+Or install with an AUR helper such as `yay` and pick either `rucola` to build from source or `rucola-notes-bin` to install a prepackaged binary:
 ```
  yay rucola
 ```
