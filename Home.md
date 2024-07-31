@@ -13,6 +13,8 @@ Rucola can be run with the `rucola` command from your terminal. It will then sta
  - passed as a positional argument
  - specified in your [[config|Configuration]] file
  - the current directory.
+> [!WARNING]
+> If you run `rucola` in your home directory without either the positional argument or the `vault_path` entry in the configuration file, rucola will index all markdown files in your entire home directory, which might take a very long time.
 
 While indexing, rucola will ignore hidden files & folders and adhere to any `.gitignore` files along the way.
 It will then show a [[Select Screen]] with a list of all the found notes, along some statistics about each note and the whole set.
