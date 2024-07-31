@@ -1,10 +1,16 @@
 ## Location
-Configuration files are - on Linux - stored in `XDG_CONFIGHOME/rucola`, which is usually `~/.config/rucola`.
+Configuration files are stored in a config folder, which should be
+ - `~/.config/rucola` on Linux
+ - `C:\Users\<User>\AppData\Roaming\rucola` on Windows
+ - `/Users/<User>/Library/Application Support/rs.rucola` on MacOS
 
 ## Defaults
-When installing rucola, a configuration file should be created in the location specified above, alongside the default .css and style files.
+When installing rucola from any source, the folder above should be created and initialized with the files contained in the repository's [`default_config`](https://github.com/Linus-Mussmaecher/rucola/tree/main/default-config) folder. Files already present (e.g. when installing for the purpose of updating) will not be replaced.
+
+These default files consist of one main TOML configuration file (see below for its entries), two TOML style files to configure the appearance of rucola itself (see [[Style]]) and two CSS files to customize the appearance of the HTML files created when converting markdown notes.
 
 ## Options
+This describes the options in the main `config.toml` file.
 
 ### File management
  - `vault_path` is the path to your default root path to open on launch. All notes in this folder will be indexed and shown in the initial [[Select Screen]]. Can be overridden with a positional argument.
