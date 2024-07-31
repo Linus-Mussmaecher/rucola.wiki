@@ -1,5 +1,5 @@
 Rucola requires three configuation files:
- - `config.toml`: The main TOML configuration file. See [below](options) for its entries.
+ - `config.toml`: The main TOML configuration file. See below for its entries.
  - `<style>.toml`: A TOML style file to customize the appearance of rucola itself. The exact name is given in `config.toml`. See [[Style]] for its entries.
  - `<cssstyle>.css`: A CSS style file to customize the appearance of the HTML files created when converting markdown notes.
 
