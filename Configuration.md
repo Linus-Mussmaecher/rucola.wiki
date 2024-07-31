@@ -1,13 +1,17 @@
-## Location
-Configuration files are stored in a config folder, which should be
+Rucola requires three configuation files:
+ - `config.toml`: The main TOML configuration file. See [below](options) for its entries.
+ - `<style>.toml`: A TOML style file to customize the appearance of rucola itself. The exact name is given in `config.toml`. See [[Style]] for its entries.
+ - `<cssstyle>.css`: A CSS style file to customize the appearance of the HTML files created when converting markdown notes.
+
+## Defaults
+One default config file, 2 TOML style files (light & dark theme) and 2 CSS style files (light & dark theme) can be found in this repository's [`default_config`](https://github.com/Linus-Mussmaecher/rucola/tree/main/default-config) folder. 
+These files should be installed on your system by any install method into rucola's default config folder, which should be:
+
  - `~/.config/rucola` on Linux
  - `C:\Users\<User>\AppData\Roaming\rucola` on Windows
  - `/Users/<User>/Library/Application Support/rs.rucola` on MacOS
 
-## Defaults
-When installing rucola from any source, the folder above should be created and initialized with the files contained in the repository's [`default_config`](https://github.com/Linus-Mussmaecher/rucola/tree/main/default-config) folder. Files already present (e.g. when installing for the purpose of updating) will not be replaced.
-
-These default files consist of one main TOML configuration file (see below for its entries), two TOML style files to configure the appearance of rucola itself (see [[Style]]) and two CSS files to customize the appearance of the HTML files created when converting markdown notes.
+On update or reinstall, already existing files will not be replaced.
 
 ## Options
 This describes the options in the main `config.toml` file.
