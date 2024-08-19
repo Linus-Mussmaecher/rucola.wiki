@@ -25,3 +25,11 @@ Additionally, rucola serves as a hub application to access an external editor or
 > If you do not wish for rucola to continuously create HTML files of your notes, remember to disable this behavior in your config file.
 
 Your can customize the look of rucola with a [[style file|Style]], either set in your config file or by passing the `-s <style_file_name>` argument.
+
+### Links
+Rucola will find links in any of the following forms:
+ - `[[target-note]]`
+ - `[[displayed-text|target-note]]`
+ - `[displayed-text](target-note)` (only if `target-note` contains not `.` or `/`, to differentiate from external links.
+
+where `target-note` is the name, not path, of the note to link to. You may freely replace ` `(space) with `-`(dash) in the name and/or ignore cases.
