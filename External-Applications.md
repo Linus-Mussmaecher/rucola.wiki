@@ -15,7 +15,7 @@ Using helix and wezterm, you can look for an already running instance of helix w
 ```nu
 def main [target_dir: string, file: string] {
  let list = wezterm cli list --format json | from json
- let pane_id = $list | where cwd =~ $target_dir | get pane_id.0;
+ let pane_id = $list | where cwd =~ $target_dir | where title =~ "hx|helix" | get pane_id.0;
  wezterm cli send-text --pane-id $pane_id --no-paste $":o ($file | str replace --all ' ' '\ ')\r"
 }
 ```
