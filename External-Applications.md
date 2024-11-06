@@ -6,7 +6,7 @@ This page lists a couple of examples on how to connect these external applicatio
 Feel free to send your own solutions to add here.
 
 ## Editors
-The basic setup that works for `vim`, `nano`, `helix`, etc. is 
+The basic setup that works for `vim`, `nano`, `helix` (note that the executable name of `helix` is sometimes `hx` depending on your system), etc. is 
 ```toml
  editor = ["<editor>", "%p"]
 ```
