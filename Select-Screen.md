@@ -101,8 +101,8 @@ From the select view, you can access a couple of file management options for you
    Your input will be interpreted as a folder - you cannot rename your notes this way.
    The name and extension at the new location will be the one the old file had.
    If the move causes the file to fall under the rules of your `.gitignore` file (if present), the note will be removed from the index.
- - **Edit** the note in your text editor (see [[Configuration]]).
- - **View** the currently selected notes HTML representation in an external viewer (see [[Configuration]]).
+ - **Edit** the note in your text editor (see [[Configuration]]) with `e` or `E`.
+ - **View** the currently selected notes HTML representation in one of two configurable external viewers (see [[Configuration]]) with `v` and `V`.
 
 ### Hot reload
 Rucola permanently tracks all file changes made within the vault folder, either through the program itself or externally and tries to keep the index up to date.
