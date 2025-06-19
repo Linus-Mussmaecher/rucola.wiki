@@ -74,7 +74,7 @@ This ordering can be changed by pressing the `S` key and then selecting a sortin
 The key combination `S`+`R` will reverse the current sorting.
 
 For every note in the list, the following statistics are shown:
- - The name.
+ - The name, derived either from the file name or [[YAML frontmatter|formatting]].
  - The number of words & characters in the note.
  - The number of *global outlinks*, i.e. links that start in that node and have a valid target.
  - The number of *local outlinks*, i.e. global outlinks whose target is in the local environment.
