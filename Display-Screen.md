@@ -1,4 +1,5 @@
 The display screen can be entered from the [[Select Screen]] and shows a number of statistics about a single note:
+ - Its name, which is either derived from its file name or [[YAML frontmatter|formatting]]
  - Word count
  - Character count
  - Tags
