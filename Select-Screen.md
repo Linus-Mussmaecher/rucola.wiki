@@ -40,9 +40,10 @@ A condition always starts with an identifier and goes to the next whitespace.
    Only notes with the given tag `[tag]` will be shown.
    Here you can use nested tags:
    A note tagged as `#math/topology` can be found by both the conditions `#math` and `#math/topology`, but not by `#topology` itself.
+   If prefix matching is active, it is enough for the note to have a tag starting with `[tag]`, i.e. `#math/topology` can also be found by conditions `#mat` or `#math/topo`. This behavior can be toggled with the `T` key, and a default option can be set in the configuration file.
  - `!#[tag]` declares a **tag exclusion condition**:
    Only notes without the given tag `[tag]` will be shown.
-   Nested tags apply as above.
+   Nested tags and prefix matching apply as above.
  - `>[note]` declares a **link condition**:
    Only notes that contain a link to the note `[note]` will be shown.
    For notes whose name contains a whitespace, replace it with `-`.
