@@ -34,6 +34,8 @@ tags:
 in your note, it will _not_ be passed to HTML conversion. Instead, rucola will use the given `title` as the name of your note (instead of the file name) and include the given tags in the note's statistics in addition to the ones found in the main body.
 You do not need to include both a title and tags.
 Including tags this way currently only support one level of subtags.
+It is possible to create multi-word tags this way, e.g. `#interesting things`.
+This is not possible with the usual markdown tags.
 
 ## Math
 By virtue of comrak and [KaTeX](https://katex.org/), rucola supports including mathematical expressions in your code. Wrap them either in single dollar signs such as `$<math>$` for inline math or double dollar signs such as `$$<math>$$` for display math:
@@ -45,3 +47,4 @@ $$
 ```
 
 ## Code
+Enclosing a part of you note in triple backticks will render it as a codeblock.
