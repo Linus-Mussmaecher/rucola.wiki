@@ -35,6 +35,11 @@ This describes the options in the main `config.toml` file.
    - `Relevant`: Show global stats if there is no filter applied and local if there is.
      This setting therefore avoids showing duplicating stats at all times.
 
+### Filtering and Sorting
+ - `tag_match` sets the default behavior for tag matching, either `"Exact"` or `"Prefix"` as described in [[Select Screen#Filter]].
+ - `default_sorting` sets the default sorting criterion for the [[Select Screen]] on program start and when clearing a filter. Possible options are `"Shuffle"`, `"Name"`, `"Words"`, `"Chars"`, `"GlobalOutLinks"`,`"LocalOutLinks"`, `"GlobalInLinks"`, `"LocalInLinks"`, `"Score"`, `"Broken"`, `"LastModified"`. The options `"Score"` generally does not make sense when a filter is not active.
+ - `default_sorting_asc` sets the default sorting direction for the [[Select Screen]] on program start and when clearing a filter.
+
 ### External programs
  - `editor` configures the command to edit your notes.
    This is a list of strings.
