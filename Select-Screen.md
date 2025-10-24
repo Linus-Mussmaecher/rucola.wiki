@@ -57,6 +57,8 @@ A condition always starts with an identifier and goes to the next whitespace.
 Only words not starting with any of these identifiers will be used in the **title match**.
 The order of these conditions words and title matching words can be freely chosen.
 All of these conditions and the title match are case insensitive.
+When creating link or backlink conditions for notes with spaces in their title, replace all spaces with dashes, e.g. `>lie-theory` will find all notes linking to the note `Lie Theory`.
+The same is true when creating tag conditions for multi-word tags (which can be created via YAML frontmatter, see [[Formatting#YAML Frontmatter]]).
 
 Additionally, you can search the **full text** of your notes.
 When including the character `|` in your search string, everything previous to the `|` will be matched as described above, while everything after will be searched for in the full text content of your files verbatim (without fuzzy matching).
