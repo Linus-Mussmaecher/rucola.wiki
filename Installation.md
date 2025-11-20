@@ -8,23 +8,37 @@ Note that in any case, some sort of [Nerd font](https://www.nerdfonts.com) will 
 For installation instructions via shell script, `.msi`, homebrew or tarball, see the [latest release](https://github.com/Linus-Mussmaecher/rucola/releases).
 These installers are generated using [`cargo dist`](https://github.com/axodotdev/cargo-dist) and are provided for Windows, Mac and Linux.
 
+### Packages
 
-#### Arch Linux
+<a href="https://repology.org/project/rucola/versions">
+    <img src="https://repology.org/badge/vertical-allrepos/rucola.svg" alt="Packaging status" align="right">
+</a>
 
-You can install `rucola` from the [official repositories](https://archlinux.org/packages/extra/x86_64/rucola/) using [pacman](https://wiki.archlinux.org/title/pacman):
+You can install `rucola` from the [official Arch User Repositories](https://archlinux.org/packages/extra/x86_64/rucola/) using [pacman](https://wiki.archlinux.org/title/pacman):
 
 ```
 pacman -S rucola
 ```
-Or install with an AUR helper such as `yay` and pick either `rucola` to build from source or `rucola-notes-bin` to install a prepackaged binary:
-```
- yay rucola
-```
+
+Rucola is also packaged for some other distributions as seen on the right.
+
 ### Crates.io
 Install using `cargo` from [`crates.io`](https://crates.io/crates/rucola-notes):
 ```
  cargo install --locked rucola-notes
 ```
+
+### Termux User Repository (TUR)
+Install using `pkg` from [`TUR`](https://github.com/termux-user-repository/tur):
+
+```
+  # First enable the TUR repo in Termux
+  pkg install tur-repo
+  pkg install rucola
+ ```
+
+Now you can use rucola on an android device.
+
 
 ### Manual Build
 If you want to build the latest commit of rucola by yourself, you can clone the repository, build & install: 
@@ -32,3 +46,23 @@ If you want to build the latest commit of rucola by yourself, you can clone the 
  git clone https://github.com/Linus-Mussmaecher/rucola
  cd rucola
  cargo install --locked --path .
+```
+
+### Pre-Built Binaries
+#### Install prebuilt binaries via shell script
+
+```sh
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/Linus-Mussmaecher/rucola/releases/download/v0.7.0/rucola-notes-installer.sh | sh
+```
+
+#### Install prebuilt binaries via powershell script
+
+```sh
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/Linus-Mussmaecher/rucola/releases/download/v0.7.0/rucola-notes-installer.ps1 | iex"
+```
+
+#### Install prebuilt binaries via Homebrew
+
+```sh
+brew install Linus-Mussmaecher/tap/rucola
+```
