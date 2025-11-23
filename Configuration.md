@@ -24,6 +24,16 @@ This describes the options in the main `config.toml` file.
    It is currently not possible to define your own file types.
    Note that your files still need to contain valid markdown or at least plaintext to be parsed, even with a differing extension.
  - `default_extension` is the default extension to append to newly created notes, `.md` by default.
+ - `cache_index`: By default, rucola re-indexes your entire vault on every launch.
+   When this option is turned on, rucola will save a cache of its internal index to a file when you quit the program and re-load it when you start the program.
+   The index file is saved in `<vault_path>/rucola_cache.toml`.
+
+   *WARNING 1*: Quitting rucola through an external method (e.g. terminating the process, closing the terminal window) will result in your index not being saved. You index will be out of sync on the next launch.
+
+   *WARNING 2*: With this option turned on, rucola will not notice any changes to your vault you make while it is closed (changing files, creating files, deleting files). Doing so will result in your index being out of sync on the next launch.
+
+   *WARNING 3*: Warning 2 also means that when using rucola on multiple machines, you should transfer your cache file every time. Otherwise, your index will be out of sync whenever you switch machines.
+   If you index is out sync, you can fix it by deleting any existing index cache files and re-launching rucola, triggering a re-index.
 
 ### Looks
  - `theme` specifies the name of .toml file that contains information about the look and colors of rucola. This file has to be contained in the config folder desribed in the initial paragraph. This option can be overridden by passing the `-s` flag along with another file name to the application. See [[Style]] for more information.
