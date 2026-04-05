@@ -55,11 +55,11 @@ This describes the options in the main `config.toml` file.
    This is a list of strings.
    The first entry will be treated as an application name, all further entries represent arguments to that command. The special argument `%p` will be replaced by the path of the note to be opened.
    Note that splitting the arguments into multiple entries is _not optional_, so `["helix",  "-v", "%p"]` will work while `["helix -v", "%p"]` will not.
-   If this value is not set, rucola tries to use your `$EDITOR` environment variable or system default application.
+   If this value is not set, rucola tries to use your `$EDITOR` environment variable or find a system default application (using `xdg-open` on Linux, `open` on Mac and `start` on Windows, see the [open crate](https://github.com/Byron/open-rs)). 
  - `viewer` configures the command for your HTML viewing application.
    The first entry will be treated as an application name, all further entries represent arguments to that command. The special argument `%p` will be replaced by the path of the note whose HTML is to be opened.
    Similar to `editor`, splitting arguments into multiple entries is _not optional_.
-   If this is not set, rucola tries to use your systems default application for HTML files.
+   If this is not set, rucola tries to use your systems default application for HTML files, using the same process as described above.
  - `viewer_type` configures the file opened by your primary viewer, either `Html` or `Markdown`. If not set, defaults to `Html`. This allows you to view files in a dedicated markdown viewer instead of compiling to HTML first.
  - `secondary_viewer` works like `viewer`, but sets a secondary viewer triggered with `V` instead of `v`. If not set, both keys will trigger the primary viewer instead.
  - `secondary_viewer_type` works like `viewer_type` except for the secondary viewer.
