@@ -5,6 +5,8 @@ To work optimally, rucola requires you to connect two external applications:
 This page lists a couple of examples on how to connect these external applications. 
 Feel free to send your own solutions to add here.
 
+If you don't use these configuration options, rucola will attempt to use your `$EDITOR` environment variable (for editing) and then fall back to the [open crate](https://github.com/Byron/open-rs), which defaults to `xdg-open` on Linux, `open` on Mac and `start` on Windows.
+
 ## Editors
 The basic setup that works for `vim`, `nano`, `helix` (note that the executable name of `helix` is sometimes `hx` depending on your system), etc. is 
 ```toml
