@@ -76,13 +76,19 @@ By default, notes will always be ordered in descending order of their match scor
 This ordering can be changed by pressing the `S` key and then selecting a sorting criteria.
 The key combination `S`+`R` will reverse the current sorting.
 
-For every note in the list, the following statistics are shown:
+For every note in the list, the following statistics are shown by default:
  - The name, derived either from the file name or [[YAML frontmatter|formatting]].
  - The number of words & characters in the note.
  - The number of *global outlinks*, i.e. links that start in that node and have a valid target.
  - The number of *local outlinks*, i.e. global outlinks whose target is in the local environment.
  - The number of *global inlinks*, i.e. links from other notes whose target is that one.
  - The number of *local inlinks*, i.e. links from other notes within the local environment whose target is that one.
+
+You can change the columns shown as well as their names and widths in the configuration file, see [[Configuration#Looks]].
+Additional columns that are not shown by default are
+- The number of broken links originating from a node.
+- The score of the note matching with the current filter.
+- The date and time of the last modification applied to this note (as tracked by your file system).
    
 These statistics let you judge how well-connected a note is, and whether it is mostly relevant within the filtered context or in general.
 You can sort by all of these values, and by the amount of broken links, which is useful for finding and purging these links.
