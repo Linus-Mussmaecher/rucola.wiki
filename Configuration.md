@@ -44,6 +44,27 @@ This describes the options in the main `config.toml` file.
      Note that you can still see the same values as global stats when using an empty filter.
    - `Relevant`: Show global stats if there is no filter applied and local if there is.
      This setting therefore avoids showing duplicating stats at all times.
+- `column_config` specifies the columns to show in the select screen and the names that are displayed.
+  It is a list of pair, where the first entry is the name to be displayed and also determines the size of the column (except for the 'name' column, which will always fill the rest of the screen).
+  The second entry is the type of column. Valid options are "Shuffle", "Name", "Words", "Chars", "GlobalOutLinks", "LocalOutLinks", "GlobalInLinks", "LocalInLinks", "Score", "Broken", "LastModified".
+  The 'Shuffle' option does not display anything and only exist to be a sorting mode later.
+  The 'Score' option will display '0' unless a filter is active.
+  Columns can be made wider by adding spaces to their names. In particular, the "LastModified" column will require 4 characters to show year, 10 to show year-month-day and 16 characters to also show the time of the last modification.
+  An example would be
+  ```toml
+  select_columns = [
+     ["Name", "Name"],
+     ["   Words", "Words"],
+     ["   Chars", "Chars"],
+     ["GlobalOut", "GlobalOutLinks"],
+     ["LocalOut", "LocalOutLinks"],
+     ["GlobalIn", "GlobalInLinks"],
+     ["LocalIn", "LocalInLinks"],
+   ]
+   ```
+   which corresponds to the default before update 0.9.0.
+
+
 
 ### Filtering and Sorting
  - `tag_match` sets the default behavior for tag matching, either `"Exact"` or `"Prefix"` as described in [[Select Screen#Filter]].
