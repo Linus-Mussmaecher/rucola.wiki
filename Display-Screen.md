@@ -15,4 +15,4 @@ This allows to you to get an overview about a note's connections in your network
 
 You can follow the links to given notes, and go back in your journey to previously visited notes.
 
-Also, you can **delete**, **move** or **rename** the note as well as open it in the configured editor or HTML viewer (see [[Configuration]]).
+Also, you can **delete**, **move**, **copy** or **rename** the note as well as open it in the configured editor or HTML viewer (see [[Configuration]]).
