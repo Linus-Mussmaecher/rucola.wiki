@@ -110,8 +110,14 @@ From the select view, you can access a couple of file management options for you
    Your input will be interpreted as a folder - you cannot rename your notes this way.
    The name and extension at the new location will be the one the old file had.
    If the move causes the file to fall under the rules of your `.gitignore` file (if present), the note will be removed from the index.
+ - **Copy** will duplicate the current note file.
+   If its filename contains a [valid date string](https://docs.rs/chrono/latest/chrono/format/strftime/index.html), e.g. `%m-%Y`, that will be replaced in the filename of the copy using [chrono](https://docs.rs/chrono/latest/chrono/index.html).
+   This can be used to create templates for daily, weekly, or monthly note and copy them at will.
+   If the target path already exists, in particular if there is not date string in the file name, the system will prepend the prefix `copy_` until a non-existing path is found (up to 10 times).
+   It is suggested to quickly rename these copy files to a fitting name.
  - **Edit** the note in your text editor (see [[Configuration]]) with `e` or `E`.
  - **View** the currently selected notes HTML representation in one of two configurable external viewers (see [[Configuration]]) with `v` and `V`.
+ - **Daily Note**: Creates a note for a daily diary entry. The title and content of this note can be configured in the in the [[Configuration]]. This option will only be shown if explicitly turned on in the configuration file.
 
 ### Hot reload
 Rucola permanently tracks all file changes made within the vault folder, either through the program itself or externally and tries to keep the index up to date.
