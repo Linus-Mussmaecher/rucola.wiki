@@ -103,3 +103,19 @@ This describes the options in the main `config.toml` file.
 
 > [!IMPORTANT]
 > If you do not wish for rucola to continuously create HTML files of your notes, remember to set `enable_html` to `false`.
+
+### Diary
+The diary table contains three options to configure the daily diary note:
+- `enabled` configures whether to show the option to create a daily note in the [[Select Screen]].
+- `title_format` sets the title of the daily note.
+  [Valid Date Strings](https://docs.rs/chrono/latest/chrono/format/strftime/index.html) in this title will be replaced by the [chrono](https://docs.rs/chrono/latest/chrono/index.html) crate. Some examples:
+  ```
+  title_format = "Diary %d %B, %Y"        # Diary 19 May, 2026
+  title_format = "%Y-%m-%d"               # 2026-05-19
+  title_format = "daily-note-%d.%m.%Y.md" # Daily note for 19.05.2026
+  title_format = "%F"                     # 2026-05-19
+  title_format = "%F.txt"                 # 2026-05-19 with file extension `.txt`
+  title_format = "diary/%F"               # 2026-05-19 in subfolder diary
+  ```
+- `initial_content`: The initial content for the newly created diary note.
+  Can contain newlines, or use triple quotation mark to use a multi-line string.
