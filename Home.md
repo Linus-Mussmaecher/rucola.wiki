@@ -4,10 +4,11 @@ Rucola is a terminal user interface designed to manage a folder of interconnecte
 
 ## Wiki Contents
  - [[Installation]] - The many different ways how to install rucola.
- - [[Configuration]] & [[Style]] - How to configure rucola to suit your needs
+ - [[Configuration]], [[Style]] & [[External Applications]] - How to configure rucola to suit your needs
  - [[Select Screen]] & [[Display Screen]] - The contents and features of rucolas two main views.
  - [[HTML Conversion]] - Features of rucolas markdown-to-HTML conversion.
  - [[Formatting]] - Special Markdown formatting for rucola, and information on inclusion of frontmatter.
+ - [[Troubleshooting]] - Solutions for some common performance problems.
 
 ## Usage
 Rucola can be run with the `rucola` command from your terminal. It will then start to index all markdown files in your _vault directory_, which is (highest to lowest priority) either
