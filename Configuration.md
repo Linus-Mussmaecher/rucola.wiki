@@ -34,6 +34,7 @@ This describes the options in the main `config.toml` file.
 
    *WARNING 3*: Warning 2 also means that when using rucola on multiple machines, you should transfer your cache file every time. Otherwise, your index will be out of sync whenever you switch machines.
    If you index is out sync, you can fix it by deleting any existing index cache files and re-launching rucola, triggering a re-index.
+- `enable_git`: By default, rucola shows some basic information about the current git repository on the [[Select Screen]]. Setting this option to `false` disables this, which might increase performance in large repositories.
 
 ### Looks
  - `theme` specifies the name of .toml file that contains information about the look and colors of rucola. This file has to be contained in the config folder desribed in the initial paragraph. This option can be overridden by passing the `-s` flag along with another file name to the application. See [[Style]] for more information.
